@@ -1,0 +1,8 @@
+{
+  "name": "SmartSpend",
+  "description": "A polished personal expense tracker with intelligent spending insights, category analytics, and Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
